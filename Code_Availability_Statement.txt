@@ -1,0 +1,6 @@
+Code availability (current status; not a claim of public deposit)
+
+Analysis scripts and the locked discovery signature have been prepared for deposition. The full reproducibility package is being checked for portability and data redistribution permissions.
+
+Proposed final statement — use only after completion and access verification:
+The analysis code, locked gene signature, software requirements and instructions for reproducing the analyses are available at [verified repository URL and release DOI, if available]. Input datasets are available from the original repositories subject to their access conditions.
